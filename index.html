@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <section id="carousel">
+        <img id="slide"
+            src="https://raw.githubusercontent.com/raphachegeke/iriaini/refs/heads/main/images/gallery/gallery1.jpg"
+            alt=""><br>
+        <span>
+            <button onclick="prevSlide()">Back</button>
+            <button onclick="nextSlide()">Next</button>
+        </span>
+    </section>
+    
+    <div>
+        <h3>1. Difference between a method and a function.</h3>
+        <p>A function is a block of code that does something, and you can use it on its own.</p>
+        <pre>
+
+        Example
+            function sayHi() {
+                console.log("Hi!");
+            }
+            sayHi(); // works anywhere
+        </pre>
+
+        <p>A method is a function that belongs to an object — it’s tied to that object and usually works with it.</p>
+        <pre>
+
+        Example
+            let dog = {
+                name: "Max",
+                bark: function() {
+                    console.log("Woof! My name is " + this.name);
+                }
+            };
+            dog.bark();
+        </pre>
+    </div>
+
+    <div>
+        <h3>2. When best to use Switchcases and If statement.</h3>
+        <p><b>if statement:</b> good when you need to check tricky stuff like less than, greater than, between two
+            numbers, or different conditions.</p>
+        <pre>
+
+        Example
+                if (score >= 90) {
+                console.log("A grade");
+                } else if (score >= 50) {
+                console.log("Pass");
+                } else {
+                console.log("Fail");
+                }
+        </pre>
+        <p><b>Switch case:</b> They’re best when you’re just checking one thing against many fixed choices.</p>
+        <pre>
+
+        Example
+                        switch (color) {
+                        case "red":
+                            console.log("Stop!");
+                            break;
+                        case "green":
+                            console.log("Go!");
+                            break;
+                        case "yellow":
+                            console.log("Slow down!");
+                            break;
+                        default:
+                            console.log("Not a traffic light color");
+                        }
+        </pre>
+    </div>
+
+    <div>
+        <h3>3. Incrementing(++) and decrementing(--) using loops( for..each, for loop, while loop)</h3>
+        <p>Increment (++) = add 1 <br>
+            Decrement (--) = subtract 1</p>
+    </div>
+
+    <div>
+        <h3>4. All Users from API</h3>
+        <ol id="users"></ol>
+    </div>
+
+    <div>
+        <h3>5. Filtered users 6-9 from API</h3>
+        <ol id="filteredUsers"></ol>
+    </div>
+
+    <div>
+        <h3>6. Filtered Posts 0-5 from API</h3>
+        <ol id="filteredPosts"></ol>
+    </div>
+
+    <div>
+        <h3>7. All Posts from API</h3>
+        <ol id="posts"></ol>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
